@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Factory</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Coffee Factory</h1>
+        
+        <div class="controls">
+            <select id="coffeeType">
+                <option value="espresso">Espresso</option>
+                <option value="latte">Latte</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="americano">Americano</option>
+            </select>
+            
+            <select id="coffeeSize">
+                <option value="small">Small</option>
+                <option value="medium">Medium</option>
+                <option value="large">Large</option>
+            </select>
+            
+            <button id="createCoffeeBtn">Create Coffee</button>
+            <button id="printOrdersBtn">Print Orders</button>
+            <button id="clearOrdersBtn">Clear Orders</button>
+        </div>
+
+        <div class="toppings">
+            <label>
+                <input type="checkbox" id="milkTopping"> Add Milk
+            </label>
+            <label>
+                <input type="checkbox" id="sugarTopping"> Add Sugar
+            </label>
+            <label>
+                <input type="checkbox" id="cinnamonTopping"> Add Cinnamon
+            </label>
+            <label>
+                <input type="checkbox" id="whippedCreamTopping"> Add Whipped Cream
+            </label>
+        </div>
+
+        <div class="orders-section">
+            <h2>Current Orders</h2>
+            <div id="ordersList"></div>
+        </div>
+
+        <div class="log-section">
+            <h2>Activity Log</h2>
+            <div class="log" id="consoleLog"></div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
